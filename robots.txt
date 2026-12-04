@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://hydchai.in/sitemap.xml
+Sitemap: https://www.hydchai.in/sitemap.xml
