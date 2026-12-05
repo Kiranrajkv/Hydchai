@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HYDCHAI — Two worlds. One cup.</title>
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="HYDCHAI: Hyderabadi Irani chai in Royapettah, Chennai. Persian roots, Hyderabadi soul. Open 24 hours, 7 days a week. Order on Swiggy.">
+<meta name="description" content="HYDCHAI: Hyderabadi Irani chai in Chennai. Persian roots, Hyderabadi soul. Open 24 hours, 7 days a week. Order on Swiggy.">
 <link rel="canonical" href="https://www.hydchai.in/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="HYDCHAI"><meta property="og:url" content="https://www.hydchai.in/">
-<meta property="og:title" content="HYDCHAI — Hyderabadi Irani chai in Royapettah, Chennai">
+<meta property="og:title" content="HYDCHAI — Hyderabadi Irani chai in Chennai">
 <meta property="og:description" content="Persian roots, Hyderabadi soul. Irani chai, bun maska and Osmania biscuits. Open 24 hours, 7 days a week.">
 <meta property="og:image" content="https://www.hydchai.in/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A cup of Irani chai in the HYDCHAI café">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://www.hydchai.in/og.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CafeOrCoffeeShop", "name": "HYDCHAI", "url": "https://www.hydchai.in/", "image": "https://www.hydchai.in/og.jpg", "logo": "https://www.hydchai.in/icon-512.png", "description": "Hyderabadi Irani chai in Royapettah, Chennai. Persian roots, Hyderabadi soul.", "telephone": ["+91 90031 75402", "+91 97890 53141"], "address": {"@type": "PostalAddress", "addressLocality": "Royapettah, Chennai", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}, "servesCuisine": ["Irani chai", "Hyderabadi"], "priceRange": "₹", "menu": "https://www.hydchai.in/#menu", "acceptsReservations": false}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CafeOrCoffeeShop", "name": "HYDCHAI", "url": "https://www.hydchai.in/", "image": "https://www.hydchai.in/og.jpg", "logo": "https://www.hydchai.in/icon-512.png", "description": "Hyderabadi Irani chai in Chennai. Persian roots, Hyderabadi soul.", "telephone": ["+91 90031 75402", "+91 97890 53141"], "address": {"@type": "PostalAddress", "addressLocality": "Chennai", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}, "servesCuisine": ["Irani chai", "Hyderabadi"], "priceRange": "₹", "menu": "https://www.hydchai.in/#menu", "acceptsReservations": false}</script>
 <meta name="theme-color" content="#FBF8F3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="media/fonts/cg-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -288,7 +288,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #3A2C22;padding-top:20px;fon
    Outfit (sans): Lead · Body · UI · Caption · Label (eyebrows) · Badges · Prices                                                    */
 :root{
  --t-display:clamp(44px,7vw,104px);  /* the two book-ends: "Two worlds. One cup." and "From Hyderabad, with love." */
- --t-h1:clamp(38px,4.6vw,66px);      /* section titles: The full menu · Royapettah, Chennai */
+ --t-h1:clamp(38px,4.6vw,66px);      /* section titles: The full menu · Chennai */
  --t-h2:clamp(28px,3.2vw,46px);      /* every story card title */
  --t-h3:clamp(24px,2vw,30px);        /* sub-titles: chosen menu item, Dine in / Takeaway / Groups, See the full menu */
  --t-h4:clamp(18px,1.45vw,21px);     /* menu card names, menu list category names */
@@ -317,8 +317,10 @@ footer .legal{grid-column:1/-1;border-top:1px solid #3A2C22;padding-top:20px;fon
 .nav nav a{font-weight:500}.nav nav a[aria-current="page"]{color:var(--ink);background:rgba(30,20,13,.06)}
 /* the running chapter label over the film is not shown: each card names its chapter and the side dots show progress */
 #chap{display:none}
+/* the film canvas stays hidden (page colour shows) until its first frame is painted, then fades in: no black flash on first load */
+#film{opacity:0;transition:opacity .6s ease}#film.on{opacity:1}
 /* the separate menu page */
-.mpage main{min-height:calc(100vh - 200px)}.mpage #menu{padding-top:calc(64px + clamp(36px,6vh,72px))}@media(max-width:760px){.mpage #menu{padding-top:calc(58px + 28px)}.nav{gap:6px;padding:0 14px}.nav nav{gap:2px}.nav nav a{padding:8px 9px;font-size:14.5px}.brand img{height:32px}.navord{white-space:nowrap;padding:0 16px}}.navord{gap:.28em}@media(max-width:420px){.navord .lg{display:none}}
+.mpage main{min-height:calc(100vh - 200px)}.mpage #menu{padding-top:calc(64px + clamp(36px,6vh,72px))}@media(max-width:760px){.mpage #menu{padding-top:calc(58px + 28px)}.nav{gap:6px;padding:0 14px}.nav nav{gap:2px}.nav nav a{padding:8px 9px;font-size:14.5px}.brand img{height:32px}.navord{white-space:nowrap;padding:0 16px}}.navord{gap:.28em}@media(max-width:420px){.navord .lg{display:none}}@media(max-width:400px){.nav{gap:4px;padding:0 12px}.nav nav a{padding:8px 7px;font-size:14px}.brand img{height:29px}}@media(max-width:350px){.brand img{height:25px}.nav nav a{padding:8px 5px;font-size:13.5px}.navord{padding:0 12px}}
 .msig,.tag{font-size:12px;font-weight:600;letter-spacing:.02em}
 .svc b,.info b{font-weight:600}
 @media(max-width:760px){
@@ -369,11 +371,11 @@ footer .legal{margin-top:8px}
 <a class="skip" href="#menu">Skip the story</a>
 <header class="nav">
   <a class="brand" href="#top" aria-label="HYDCHAI, back to the start"><img src="media/brand/logo.webp" width="415" height="132" alt="HYDCHAI"></a>
-  <nav aria-label="Main"><a class="keep" href="#top">Home</a><a href="#story">Story</a><a class="keep" href="menu.html">Menu</a><a href="#visit">Visit</a></nav>
+  <nav aria-label="Main"><a class="keep" href="#top">Home</a><a class="keep" href="menu.html">Menu</a><a class="keep" href="#visit">Visit</a></nav>
   <a class="btn pri sm navord" data-swiggy href="#" target="_blank" rel="noopener" aria-label="Order online on Swiggy">Order<span class="lg">online</span></a>
 </header>
 <main id="top">
-<h1 class="sr">HYDCHAI: Hyderabadi Irani chai in Royapettah, Chennai. Open 24/7.</h1>
+<h1 class="sr">HYDCHAI: Hyderabadi Irani chai in Chennai. Open 24/7.</h1>
 <section id="story" aria-label="The HYDCHAI story">
   <div class="stage">
     <canvas id="gl" role="img" aria-label="A 3D journey: two drops of tea and milk; a Persian star that becomes an arch; the arches and cafés of Hyderabad; milk simmering until malai forms; tea brewing on dum in a sealed brass pot; the two meeting in a HYDCHAI cup; two cups and Osmania biscuits on a marble table."></canvas>
@@ -446,7 +448,7 @@ footer .legal{margin-top:8px}
     <div class="vgrid">
       <div class="up">
         <span class="eyebrow">09 · Visit HYDCHAI</span>
-        <h2 id="visitH">Royapettah, Chennai. <em style="color:var(--amber)">Open 24/7.</em></h2>
+        <h2 id="visitH">Chennai. <em style="color:var(--amber)">Open 24/7.</em></h2>
         <p style="margin-top:16px;max-width:46ch">Come in for a chai at seven in the morning or three at night. Marble-topped tables, the full menu and a pot that is always on.</p>
         <ul class="info">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Chennai</b><small>Tamil Nadu, India</small></div></li>
@@ -470,7 +472,7 @@ footer .legal{margin-top:8px}
     <div class="ftext">
       <span class="eyebrow">10 · A tradition worth sharing</span>
       <h2 id="finH">From Hyderabad, with love.</h2>
-      <p>Now pouring in Royapettah, Chennai. Open 24 hours, 7 days a week.</p>
+      <p>Now pouring in Chennai. Open 24 hours, 7 days a week.</p>
       <div class="cta"><a class="btn pri" data-swiggy href="#" target="_blank" rel="noopener">Order on Swiggy</a><a class="btn sec" data-dirs href="#" target="_blank" rel="noopener">Get directions</a></div>
     </div>
     <picture class="finimg"><source media="(max-aspect-ratio: 1/1)" srcset="media/finale/charminar-tall.webp"><img src="media/finale/charminar-2400.webp" srcset="media/finale/charminar-1400.webp 1400w, media/finale/charminar-2400.webp 2400w" sizes="100vw" width="2400" height="1357" loading="lazy" decoding="async" alt="The Charminar in Hyderabad at golden hour, with a steaming cup of HYDCHAI Irani chai on a marble ledge in front."></picture>
@@ -479,7 +481,7 @@ footer .legal{margin-top:8px}
 </main>
 <footer>
   <div class="wrap">
-    <div><img class="flogo" src="media/brand/logo-light.webp" width="560" height="210" alt="HYDCHAI — Hyderabadi Irani chai" loading="lazy"><p style="margin-top:8px">Hyderabadi Irani chai. Persian roots. Hyderabadi soul.</p><p style="margin-top:4px">Royapettah, Chennai · Open 24/7</p></div>
+    <div><img class="flogo" src="media/brand/logo-light.webp" width="560" height="210" alt="HYDCHAI — Hyderabadi Irani chai" loading="lazy"><p style="margin-top:8px">Hyderabadi Irani chai. Persian roots. Hyderabadi soul.</p><p style="margin-top:4px">Chennai · Open 24/7</p></div>
     <div><h3>Visit</h3><a href="#story">The story</a><a href="menu.html">Menu</a><a href="#visit">The café</a><a data-dirs href="#" target="_blank" rel="noopener">Directions</a></div>
     <div><h3>Order and enquiries</h3><a data-swiggy href="#" target="_blank" rel="noopener">Order on Swiggy</a><a href="tel:+919003175402">+91 90031 75402</a><a href="tel:+919789053141">+91 97890 53141</a></div>
     <div class="legal">© 2026 HYDCHAI. From Hyderabad, with love.</div>
@@ -505,13 +507,14 @@ if(staticMode)document.documentElement.classList.add("static");
 let lenis=null;
 if(window.Lenis&&hasG&&!reduce){lenis=new Lenis({lerp:.1,smoothWheel:true,wheelMultiplier:.9});lenis.on("scroll",ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
 /* Home (and the logo): from far down the page, the page dissolves to cream and comes back at the start, instead of scrolling all the way up */
-const homeFade=()=>{let v=document.getElementById("homeFade");
+const homeFade=(el)=>{let v=document.getElementById("homeFade");
   if(!v){v=document.createElement("div");v.id="homeFade";v.setAttribute("aria-hidden","true");v.style.cssText="position:fixed;inset:0;z-index:29;background:var(--bg);opacity:0;pointer-events:none;transition:opacity .38s ease";document.body.appendChild(v)}
   v.style.pointerEvents="auto";requestAnimationFrame(()=>{v.style.opacity="1"});
-  setTimeout(()=>{if(lenis)lenis.scrollTo(0,{immediate:true,force:true});scrollTo(0,0);
+  setTimeout(()=>{const y=el?Math.max(0,el.getBoundingClientRect().top+scrollY-60):0;if(lenis)lenis.scrollTo(y,{immediate:true,force:true});scrollTo(0,y);
     setTimeout(()=>{v.style.transition="opacity .7s ease";v.style.opacity="0";setTimeout(()=>{v.style.pointerEvents="none";v.style.transition="opacity .38s ease"},720)},140)},400)};
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{const id=a.getAttribute("href");if(id.length<2)return;const el=document.querySelector(id);if(!el)return;e.preventDefault();
-  if(id==="#top"&&scrollY>innerHeight*1.2&&!reduce){homeFade();history.replaceState(null,"",location.pathname+location.search);return}if(lenis)lenis.scrollTo(el,{duration:1.6,offset:id==="#top"||id==="#story"?0:-60});else el.scrollIntoView({behavior:reduce?"auto":"smooth"});history.replaceState(null,"",id)}));
+  if(id==="#top"&&scrollY>innerHeight*1.2&&!reduce){homeFade();history.replaceState(null,"",location.pathname+location.search);return}
+  if(id==="#visit"&&!reduce&&Math.abs(el.getBoundingClientRect().top-60)>innerHeight*1.2){homeFade(el);history.replaceState(null,"",id);return}if(lenis)lenis.scrollTo(el,{duration:1.6,offset:id==="#top"||id==="#story"?0:-60});else el.scrollIntoView({behavior:reduce?"auto":"smooth"});history.replaceState(null,"",id)}));
 
 /* world layout (x): prologue -78 · Persian ceiling -55 · arch -50 · arcade -46…-35.5 · café -26 · counter 0 · ritual table +24 */
 const PAN={x:4.6,z:-.6},POT={x:-4.6,z:-.6};
@@ -566,7 +569,7 @@ const Film=(()=>{const cv=document.getElementById("film"),cx=cv.getContext("2d",
   const pick=id=>{if(bmp.has(id))return id;for(let d=1;d<90;d++){if(bmp.has(id-d*dir))return id-d*dir;if(bmp.has(id+d*dir))return id+d*dir}return -1};
   /* wide (16:9) frames cover the whole canvas, cropped from the centre; square frames fill a square canvas,
      or on a landscape screen sit as a crisp framed square in the middle, with the page colour around them */
-  const paint=(b,a)=>{const cw=cv.width,ch=cv.height,ar=b.width/b.height;cx.globalAlpha=a;
+  const paint=(b,a)=>{if(!cv.classList.contains("on"))requestAnimationFrame(()=>cv.classList.add("on"));const cw=cv.width,ch=cv.height,ar=b.width/b.height;cx.globalAlpha=a;
     if(ar>1.2||ar<.85||Math.abs(cw-ch)<4){const s=Math.max(cw/b.width,ch/b.height),w=b.width*s,h=b.height*s;cx.drawImage(b,(cw-w)/2,(ch-h)/2,w,h);return}
     const pd=Math.round(Math.max(12,Math.min(24,ch/sc*.025))*sc),sd=Math.min(cw,ch)-2*pd,x=(cw-sd)/2,y=(ch-sd)/2,r=18*sc;
     if(a>.99){cx.save();cx.shadowColor="rgba(60,40,20,.28)";cx.shadowBlur=60*sc;cx.shadowOffsetY=26*sc;cx.fillStyle=`rgb(${BG})`;cx.beginPath();cx.roundRect(x,y,sd,sd,r);cx.fill();cx.restore()}
@@ -613,7 +616,7 @@ const Film=(()=>{const cv=document.getElementById("film"),cx=cv.getContext("2d",
     const side=Math.round(Math.min(W,avH)),cw=horiz?W:side,chh=horiz?avH:side,x=horiz?0:Math.round((W-side)/2),y=Math.round(horiz?top:top+Math.max(0,avH-side-24)),f=Math.round(side*.12);
     cv.style.width=cw+"px";cv.style.height=chh+"px";cv.style.transform=`translate(${x}px,${y}px)`;
     if(sv){sv.style.width=cv.style.width;sv.style.height=cv.style.height;sv.style.transform=cv.style.transform}
-    const k=Math.min(dpr,(horiz?1920:size)/cw),pw=Math.round(cw*k),ph=Math.round(chh*k);sc=k;if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph;shown=-1}if(sv&&(sv.width!==pw||sv.height!==ph)){sv.width=pw;sv.height=ph}
+    const k=Math.min(dpr,(horiz?1920:size)/cw),pw=Math.round(cw*k),ph=Math.round(chh*k);sc=k;if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph;shown=-1;cx.fillStyle=`rgb(${BG})`;cx.fillRect(0,0,pw,ph)}if(sv&&(sv.width!==pw||sv.height!==ph)){sv.width=pw;sv.height=ph}
     cx.imageSmoothingEnabled=true;cx.imageSmoothingQuality="high";
     const m=horiz||H-side<4?"none":`linear-gradient(to bottom,transparent 0,#000 ${f}px,#000 calc(100% - ${f}px),transparent 100%)`;
     cv.style.webkitMaskImage=cv.style.maskImage=m;if(sv)sv.style.webkitMaskImage=sv.style.maskImage=m;cv.classList.toggle("framed",false);
@@ -1170,7 +1173,7 @@ const vegTag=m=>m.v===1?'<span class="vd" aria-hidden="true"></span>Vegetarian':
     <path d="M${cx-52} 470v-34q0-14 12-14h10v48M${cx+52} 470v-34q0-14-12-14h-10v48" fill="none" stroke="#5A3B26" stroke-width="3"/>
     <path d="M${cx-10} 388h12l-1 9h-10z" fill="#FFFFFF" stroke="#D8C7B2"/><ellipse cx="${cx-4}" cy="388" rx="6" ry="1.6" fill="#B0723A"/></g>`;
   const ids=[230,400,570];
-  const svg=`<svg class="store" viewBox="0 0 800 600" role="img" aria-label="Illustration of the HYDCHAI café in Royapettah: a white façade with three pointed arches, marble tables inside, and an Open 24/7 sign.">
+  const svg=`<svg class="store" viewBox="0 0 800 600" role="img" aria-label="Illustration of the HYDCHAI café in Chennai: a white façade with three pointed arches, marble tables inside, and an Open 24/7 sign.">
   <defs>${ids.map(cx=>`<clipPath id="cp${cx}"><path d="${arch(cx,124,196,300,cx===400?520:452)}"/></clipPath>`).join("")}<linearGradient id="skyS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF6F0"/><stop offset="1" stop-color="#F4EADF"/></linearGradient></defs>
   <rect width="800" height="600" fill="url(#skyS)"/>
   <rect x="0" y="520" width="800" height="80" fill="#EEE5D9"/><path d="M0 520h800" stroke="#DED1C1" stroke-width="2"/><path d="M0 556h800" stroke="#E5DACC"/>

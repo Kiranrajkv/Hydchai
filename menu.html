@@ -283,7 +283,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #3A2C22;padding-top:20px;fon
    Outfit (sans): Lead · Body · UI · Caption · Label (eyebrows) · Badges · Prices                                                    */
 :root{
  --t-display:clamp(44px,7vw,104px);  /* the two book-ends: "Two worlds. One cup." and "From Hyderabad, with love." */
- --t-h1:clamp(38px,4.6vw,66px);      /* section titles: The full menu · Royapettah, Chennai */
+ --t-h1:clamp(38px,4.6vw,66px);      /* section titles: The full menu · Chennai */
  --t-h2:clamp(28px,3.2vw,46px);      /* every story card title */
  --t-h3:clamp(24px,2vw,30px);        /* sub-titles: chosen menu item, Dine in / Takeaway / Groups, See the full menu */
  --t-h4:clamp(18px,1.45vw,21px);     /* menu card names, menu list category names */
@@ -312,8 +312,10 @@ footer .legal{grid-column:1/-1;border-top:1px solid #3A2C22;padding-top:20px;fon
 .nav nav a{font-weight:500}.nav nav a[aria-current="page"]{color:var(--ink);background:rgba(30,20,13,.06)}
 /* the running chapter label over the film is not shown: each card names its chapter and the side dots show progress */
 #chap{display:none}
+/* the film canvas stays hidden (page colour shows) until its first frame is painted, then fades in: no black flash on first load */
+#film{opacity:0;transition:opacity .6s ease}#film.on{opacity:1}
 /* the separate menu page */
-.mpage main{min-height:calc(100vh - 200px)}.mpage #menu{padding-top:calc(64px + clamp(36px,6vh,72px))}@media(max-width:760px){.mpage #menu{padding-top:calc(58px + 28px)}.nav{gap:6px;padding:0 14px}.nav nav{gap:2px}.nav nav a{padding:8px 9px;font-size:14.5px}.brand img{height:32px}.navord{white-space:nowrap;padding:0 16px}}.navord{gap:.28em}@media(max-width:420px){.navord .lg{display:none}}
+.mpage main{min-height:calc(100vh - 200px)}.mpage #menu{padding-top:calc(64px + clamp(36px,6vh,72px))}@media(max-width:760px){.mpage #menu{padding-top:calc(58px + 28px)}.nav{gap:6px;padding:0 14px}.nav nav{gap:2px}.nav nav a{padding:8px 9px;font-size:14.5px}.brand img{height:32px}.navord{white-space:nowrap;padding:0 16px}}.navord{gap:.28em}@media(max-width:420px){.navord .lg{display:none}}@media(max-width:400px){.nav{gap:4px;padding:0 12px}.nav nav a{padding:8px 7px;font-size:14px}.brand img{height:29px}}@media(max-width:350px){.brand img{height:25px}.nav nav a{padding:8px 5px;font-size:13.5px}.navord{padding:0 12px}}
 .msig,.tag{font-size:12px;font-weight:600;letter-spacing:.02em}
 .svc b,.info b{font-weight:600}
 @media(max-width:760px){
@@ -364,7 +366,7 @@ footer .legal{margin-top:8px}
 <a class="skip" href="#menu">Skip to the menu</a>
 <header class="nav">
   <a class="brand" href="./" aria-label="HYDCHAI, back to the start"><img src="media/brand/logo.webp" width="415" height="132" alt="HYDCHAI"></a>
-  <nav aria-label="Main"><a class="keep" href="./">Home</a><a href="./#story">Story</a><a class="keep" href="menu.html" aria-current="page">Menu</a><a href="./#visit">Visit</a></nav>
+  <nav aria-label="Main"><a class="keep" href="./">Home</a><a class="keep" href="menu.html" aria-current="page">Menu</a><a class="keep" href="./#visit">Visit</a></nav>
   <a class="btn pri sm navord" data-swiggy href="#" target="_blank" rel="noopener" aria-label="Order online on Swiggy">Order<span class="lg">online</span></a>
 </header>
 <main id="top">
@@ -402,7 +404,7 @@ footer .legal{margin-top:8px}
 </main>
 <footer>
   <div class="wrap">
-    <div><img class="flogo" src="media/brand/logo-light.webp" width="560" height="210" alt="HYDCHAI — Hyderabadi Irani chai" loading="lazy"><p style="margin-top:8px">Hyderabadi Irani chai. Persian roots. Hyderabadi soul.</p><p style="margin-top:4px">Royapettah, Chennai · Open 24/7</p></div>
+    <div><img class="flogo" src="media/brand/logo-light.webp" width="560" height="210" alt="HYDCHAI — Hyderabadi Irani chai" loading="lazy"><p style="margin-top:8px">Hyderabadi Irani chai. Persian roots. Hyderabadi soul.</p><p style="margin-top:4px">Chennai · Open 24/7</p></div>
     <div><h3>Visit</h3><a href="./#story">The story</a><a href="menu.html">Menu</a><a href="./#visit">The café</a><a data-dirs href="#" target="_blank" rel="noopener">Directions</a></div>
     <div><h3>Order and enquiries</h3><a data-swiggy href="#" target="_blank" rel="noopener">Order on Swiggy</a><a href="tel:+919003175402">+91 90031 75402</a><a href="tel:+919789053141">+91 97890 53141</a></div>
     <div class="legal">© 2026 HYDCHAI. From Hyderabad, with love.</div>
