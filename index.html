@@ -1229,6 +1229,41 @@ const vegTag=m=>m.v===1?'<span class="vd" aria-hidden="true"></span>Vegetarian':
   addEventListener("load",()=>hasG&&ScrollTrigger.refresh());
 }
 
+/* ---------- 10 · ?play — hands-free auto-scroll (screen recordings, café screens). Visitors never see it.
+   ?play           story film in ~40 s (about 55 fps), then menu, visit and finale with short pauses
+   ?play=1.5       1.5× faster (0.5 = slower)       &loop  start again from the top at the end
+   Space pauses / resumes; scrolling, swiping or Esc hands control back. ---------- */
+{
+  const qp=new URLSearchParams(location.search);
+  if(qp.has("play")&&document.getElementById("story")){
+    const mult=Math.min(4,Math.max(.25,parseFloat(qp.get("play"))||1)),loop=qp.has("loop"),STORY=40/mult,REST=innerHeight*.32*mult;
+    const story=document.getElementById("story"),Y=el=>el?el.getBoundingClientRect().top+scrollY:0;
+    const go=v=>{if(lenis)lenis.scrollTo(v,{immediate:true,force:true});else scrollTo(0,v)};
+    const maxY=()=>document.documentElement.scrollHeight-innerHeight;
+    let y=0,last=0,hold=2,paused=false,stopped=false,stops=[],t0=performance.now();
+    const plan=()=>{const m=document.getElementById("menu"),v=document.getElementById("visit");stops=[[Y(m)-60,3],[Y(v)-60,3]].filter(s=>s[0]>0)};
+    const hideCur=document.createElement("style");hideCur.textContent="html.playing,html.playing *{cursor:none!important}";document.head.appendChild(hideCur);
+    const stop=()=>{if(stopped)return;stopped=true;document.documentElement.classList.remove("playing")};
+    addEventListener("wheel",stop,{passive:true});addEventListener("touchstart",stop,{passive:true});
+    addEventListener("keydown",e=>{if(e.key===" "){e.preventDefault();paused=!paused;last=0}else if(["Escape","ArrowUp","ArrowDown","PageUp","PageDown","Home","End"].includes(e.key))stop()});
+    const tick=now=>{if(stopped)return;requestAnimationFrame(tick);
+      const f=window.__film&&window.__film();
+      if(!last){ /* wait until the film has loaded (or 20 s at most) before starting */
+        if(f&&f.of&&f.packs<f.of&&now-t0<20000)return;
+        last=now;plan();document.documentElement.classList.add("playing");return}
+      const dt=Math.min(.05,(now-last)/1000);last=now;if(paused)return;
+      if(hold>0){hold-=dt;return}
+      const s0=Y(story),s1=s0+story.offsetHeight-innerHeight;
+      const v=(y>=s0-2&&y<s1)?(s1-s0)/STORY:REST;
+      const ny=Math.min(maxY(),y+v*dt);
+      const hit=stops.find(s=>y<s[0]&&ny>=s[0]);
+      y=hit?hit[0]:ny;if(hit)hold=hit[1]/Math.sqrt(mult);
+      go(y);
+      if(y>=maxY()-1){if(loop){hold=4;setTimeout(()=>{y=0;go(0);hold=2;plan()},4000)}else stop()}};
+    addEventListener("load",()=>{y=0;go(0);requestAnimationFrame(tick)});
+  }
+}
+
 }
 </script>
 </body>
