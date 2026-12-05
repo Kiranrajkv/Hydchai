@@ -20,7 +20,7 @@
 
 /* HYDCHAI — one continuous story, then the menu, the café and the finale.
    Porcelain and espresso; Persian turquoise as the heritage accent; orange only on primary CTAs. Cormorant Garamond + Outfit. */
-:root{--bg:#FBF8F3;--white:#FFFFFF;--card:#F5EFEA;--line:#E6DACB;--ink:#1E140D;--ink2:#4A3D33;--mut:#6B5C50;--amber:#7A3E14;--brass:#86672F;--tq:#2A6F75;--btn:#C2410C;--btnH:#A9380A;--r:22px}
+:root{--bg:#FBF8F3;--white:#FFFFFF;--card:#F5EFEA;--line:#E6DACB;--ink:#1E140D;--ink2:#4A3D33;--mut:#6B5C50;--amber:#7A3E14;--brass:#86672F;--tq:#86672F;--btn:#C2410C;--btnH:#A9380A;--r:22px}
 *{box-sizing:border-box;min-width:0}
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
 html{scroll-padding-top:76px}
@@ -78,7 +78,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .hero .h1 em{font-style:italic;color:var(--amber)}
 .hero p{margin-top:16px;font:italic 500 clamp(18px,1.7vw,24px) Cormorant,serif;color:var(--ink2)}
 .b-star{left:0;right:0;bottom:10vh;text-align:center;max-width:none;font:italic 500 clamp(18px,1.8vw,24px) Cormorant,serif;color:var(--ink2)}
-.b-star span{color:var(--tq)}
+.b-star span{color:var(--amber)}
 .call{position:absolute;z-index:4;font-size:13px;line-height:1.35;opacity:0;pointer-events:none;white-space:nowrap;transform:translate(-50%,-50%)}
 .call b{display:block;font:italic 500 18px Cormorant,serif}
 .call i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
@@ -173,11 +173,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .mc>.mcb{will-change:transform}
 .mcb{position:relative;display:flex;flex-direction:column;width:100%;padding:0;border:0;border-radius:20px;overflow:hidden;background:var(--white);color:var(--ink);font:inherit;text-align:left;cursor:pointer;
   box-shadow:0 1px 0 rgba(30,20,13,.05),0 22px 44px -26px rgba(60,40,20,.42);transition:box-shadow .35s}
-.mc.on .mcb{box-shadow:0 0 0 1.5px rgba(42,111,117,.55),0 34px 60px -30px rgba(60,40,20,.55)}
+.mc.on .mcb{box-shadow:0 0 0 2px rgba(194,65,12,.78),0 34px 60px -30px rgba(60,40,20,.55)}
 .mcb:focus-visible{outline:3px solid #D98B4E;outline-offset:3px}
 .mci{position:relative;display:block;aspect-ratio:1/1;background:radial-gradient(120% 95% at 50% 18%,#FFFFFF 0%,#F7F1E9 58%,#EEE4D7 100%)}
 .mci img{position:absolute;left:7%;top:50%;transform:translateY(-46%);width:86%;height:auto;z-index:1;-webkit-user-drag:none;user-select:none;pointer-events:none}
-.msig{position:absolute;z-index:2;top:12px;left:12px;font:600 11.5px Outfit;color:var(--tq);background:rgba(255,255,255,.88);border:1px solid rgba(42,111,117,.28);border-radius:999px;padding:4px 10px}
+.msig{position:absolute;z-index:2;top:12px;left:12px;font:600 11.5px Outfit;color:var(--tq);background:rgba(255,255,255,.88);border:1px solid rgba(134,103,47,.32);border-radius:999px;padding:4px 10px}
 .mtx{display:flex;flex-direction:column;justify-content:space-between;gap:7px;padding:14px 16px 17px;flex:1}
 .mtx .n{font:600 21px/1.15 Cormorant,serif;min-height:2.3em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .mtx .r{display:flex;align-items:center;gap:8px;font:600 15.5px Outfit;white-space:nowrap}
@@ -197,7 +197,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .vgrid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,5vw,80px);align-items:center}
 .info{display:grid;gap:18px;margin:26px 0 28px;padding:0;list-style:none}
 .info li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
-.info svg{width:24px;height:24px;color:var(--tq);margin-top:3px}
+.info svg{width:24px;height:24px;color:var(--ink2);margin-top:3px}
 .info b{display:block;font-weight:600}
 .info a{text-decoration-color:#CDBFAE;text-underline-offset:3px}
 .info small{color:var(--mut);font-size:13px}
@@ -321,6 +321,43 @@ footer .legal{grid-column:1/-1;border-top:1px solid #3A2C22;padding-top:20px;fon
  .stage .beat p{font-size:15.5px;margin-top:8px}.stage .hero p{font-size:var(--t-tag)}
  .msig{font-size:11px}.lex b,.call b{font-size:17px}
 }
+
+/* ===== SPACING SYSTEM: one rhythm for every section after the story =====
+   eyebrow → heading 14 · heading → text 16 · text → controls 32 · controls → content 24 · section 120/72 */
+.blk,#menu{padding-top:clamp(88px,12vh,120px);padding-bottom:clamp(88px,12vh,120px)}
+.head p{margin-top:16px}
+#menu .head{margin-bottom:32px}
+.mnav{margin-top:0}
+.shelf{margin-top:24px}
+.pick{padding:8px 0 0}
+.full{margin-top:48px}
+.svc{margin-top:64px;gap:20px}
+.svc article{padding:0 0 26px;overflow:hidden;display:flex;flex-direction:column}
+.svc article>*:not(.sph){margin-left:26px;margin-right:26px}
+.sph{display:block;aspect-ratio:5/3;margin:0 0 6px;background:radial-gradient(120% 95% at 50% 18%,#FFFFFF 0%,#F7F1E9 58%,#EEE4D7 100%);border-bottom:1px solid var(--line)}
+.sph img{display:block;width:100%;height:100%;object-fit:contain;padding:6% 8% 4%}
+.svc h3{margin:18px 26px 8px}
+footer{padding-top:72px;padding-bottom:36px}
+footer .wrap{gap:40px}
+footer h3{margin-bottom:12px}
+footer .legal{margin-top:8px}
+.mpage #menu{padding-top:calc(64px + clamp(48px,7vh,72px))}
+@media(max-width:760px){
+ .blk,#menu{padding-top:72px;padding-bottom:72px}
+ .mact .btn{flex:none;white-space:nowrap;padding:0 20px}
+ .mact .arw{width:44px;height:44px}
+ .vgrid{gap:40px}
+ .svc{margin-top:40px;gap:16px}
+ .full{margin-top:36px}
+ .mact{flex-wrap:nowrap;justify-content:space-between;gap:12px}
+ .mact .arrows{gap:6px}
+ .full summary{display:grid;grid-template-columns:1fr auto;column-gap:16px;row-gap:2px}
+ .full summary span:not(.pl){grid-column:1;grid-row:2}
+ .full summary .pl{grid-column:2;grid-row:1/3}
+ footer{padding-top:56px;padding-bottom:32px}
+ footer .wrap{gap:36px}
+ .mpage #menu{padding-top:calc(58px + 36px)}
+}
 </style>
 </head>
 <body class="mpage">
@@ -334,7 +371,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #3A2C22;padding-top:20px;fon
 <section class="blk" id="menu" aria-labelledby="menuH">
   <div class="wrap">
     <div class="head">
-      <div><span class="eyebrow">HYDCHAI · Menu</span><h1 id="menuH">The full menu.</h1><p style="margin-top:8px">From Irani chai to Osmania biscuits. Pick anything below and we'll bring it to the table.</p></div>
+      <div><span class="eyebrow">HYDCHAI · Menu</span><h1 id="menuH">The full menu.</h1><p>From Irani chai to Osmania biscuits. Pick anything below and we'll bring it to the table.</p></div>
       <a class="btn pri" data-swiggy href="#" target="_blank" rel="noopener">Order on Swiggy</a>
     </div>
     <nav class="mnav" aria-label="Menu categories"><div class="tabs" id="tabs"></div>

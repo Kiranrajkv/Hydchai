@@ -25,7 +25,7 @@
 
 /* HYDCHAI — one continuous story, then the menu, the café and the finale.
    Porcelain and espresso; Persian turquoise as the heritage accent; orange only on primary CTAs. Cormorant Garamond + Outfit. */
-:root{--bg:#FBF8F3;--white:#FFFFFF;--card:#F5EFEA;--line:#E6DACB;--ink:#1E140D;--ink2:#4A3D33;--mut:#6B5C50;--amber:#7A3E14;--brass:#86672F;--tq:#2A6F75;--btn:#C2410C;--btnH:#A9380A;--r:22px}
+:root{--bg:#FBF8F3;--white:#FFFFFF;--card:#F5EFEA;--line:#E6DACB;--ink:#1E140D;--ink2:#4A3D33;--mut:#6B5C50;--amber:#7A3E14;--brass:#86672F;--tq:#86672F;--btn:#C2410C;--btnH:#A9380A;--r:22px}
 *{box-sizing:border-box;min-width:0}
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
 html{scroll-padding-top:76px}
@@ -83,7 +83,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .hero .h1 em{font-style:italic;color:var(--amber)}
 .hero p{margin-top:16px;font:italic 500 clamp(18px,1.7vw,24px) Cormorant,serif;color:var(--ink2)}
 .b-star{left:0;right:0;bottom:10vh;text-align:center;max-width:none;font:italic 500 clamp(18px,1.8vw,24px) Cormorant,serif;color:var(--ink2)}
-.b-star span{color:var(--tq)}
+.b-star span{color:var(--amber)}
 .call{position:absolute;z-index:4;font-size:13px;line-height:1.35;opacity:0;pointer-events:none;white-space:nowrap;transform:translate(-50%,-50%)}
 .call b{display:block;font:italic 500 18px Cormorant,serif}
 .call i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
@@ -178,11 +178,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .mc>.mcb{will-change:transform}
 .mcb{position:relative;display:flex;flex-direction:column;width:100%;padding:0;border:0;border-radius:20px;overflow:hidden;background:var(--white);color:var(--ink);font:inherit;text-align:left;cursor:pointer;
   box-shadow:0 1px 0 rgba(30,20,13,.05),0 22px 44px -26px rgba(60,40,20,.42);transition:box-shadow .35s}
-.mc.on .mcb{box-shadow:0 0 0 1.5px rgba(42,111,117,.55),0 34px 60px -30px rgba(60,40,20,.55)}
+.mc.on .mcb{box-shadow:0 0 0 2px rgba(194,65,12,.78),0 34px 60px -30px rgba(60,40,20,.55)}
 .mcb:focus-visible{outline:3px solid #D98B4E;outline-offset:3px}
 .mci{position:relative;display:block;aspect-ratio:1/1;background:radial-gradient(120% 95% at 50% 18%,#FFFFFF 0%,#F7F1E9 58%,#EEE4D7 100%)}
 .mci img{position:absolute;left:7%;top:50%;transform:translateY(-46%);width:86%;height:auto;z-index:1;-webkit-user-drag:none;user-select:none;pointer-events:none}
-.msig{position:absolute;z-index:2;top:12px;left:12px;font:600 11.5px Outfit;color:var(--tq);background:rgba(255,255,255,.88);border:1px solid rgba(42,111,117,.28);border-radius:999px;padding:4px 10px}
+.msig{position:absolute;z-index:2;top:12px;left:12px;font:600 11.5px Outfit;color:var(--tq);background:rgba(255,255,255,.88);border:1px solid rgba(134,103,47,.32);border-radius:999px;padding:4px 10px}
 .mtx{display:flex;flex-direction:column;justify-content:space-between;gap:7px;padding:14px 16px 17px;flex:1}
 .mtx .n{font:600 21px/1.15 Cormorant,serif;min-height:2.3em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .mtx .r{display:flex;align-items:center;gap:8px;font:600 15.5px Outfit;white-space:nowrap}
@@ -202,7 +202,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .vgrid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,5vw,80px);align-items:center}
 .info{display:grid;gap:18px;margin:26px 0 28px;padding:0;list-style:none}
 .info li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
-.info svg{width:24px;height:24px;color:var(--tq);margin-top:3px}
+.info svg{width:24px;height:24px;color:var(--ink2);margin-top:3px}
 .info b{display:block;font-weight:600}
 .info a{text-decoration-color:#CDBFAE;text-underline-offset:3px}
 .info small{color:var(--mut);font-size:13px}
@@ -326,6 +326,43 @@ footer .legal{grid-column:1/-1;border-top:1px solid #3A2C22;padding-top:20px;fon
  .stage .beat p{font-size:15.5px;margin-top:8px}.stage .hero p{font-size:var(--t-tag)}
  .msig{font-size:11px}.lex b,.call b{font-size:17px}
 }
+
+/* ===== SPACING SYSTEM: one rhythm for every section after the story =====
+   eyebrow → heading 14 · heading → text 16 · text → controls 32 · controls → content 24 · section 120/72 */
+.blk,#menu{padding-top:clamp(88px,12vh,120px);padding-bottom:clamp(88px,12vh,120px)}
+.head p{margin-top:16px}
+#menu .head{margin-bottom:32px}
+.mnav{margin-top:0}
+.shelf{margin-top:24px}
+.pick{padding:8px 0 0}
+.full{margin-top:48px}
+.svc{margin-top:64px;gap:20px}
+.svc article{padding:0 0 26px;overflow:hidden;display:flex;flex-direction:column}
+.svc article>*:not(.sph){margin-left:26px;margin-right:26px}
+.sph{display:block;aspect-ratio:5/3;margin:0 0 6px;background:radial-gradient(120% 95% at 50% 18%,#FFFFFF 0%,#F7F1E9 58%,#EEE4D7 100%);border-bottom:1px solid var(--line)}
+.sph img{display:block;width:100%;height:100%;object-fit:contain;padding:6% 8% 4%}
+.svc h3{margin:18px 26px 8px}
+footer{padding-top:72px;padding-bottom:36px}
+footer .wrap{gap:40px}
+footer h3{margin-bottom:12px}
+footer .legal{margin-top:8px}
+.mpage #menu{padding-top:calc(64px + clamp(48px,7vh,72px))}
+@media(max-width:760px){
+ .blk,#menu{padding-top:72px;padding-bottom:72px}
+ .mact .btn{flex:none;white-space:nowrap;padding:0 20px}
+ .mact .arw{width:44px;height:44px}
+ .vgrid{gap:40px}
+ .svc{margin-top:40px;gap:16px}
+ .full{margin-top:36px}
+ .mact{flex-wrap:nowrap;justify-content:space-between;gap:12px}
+ .mact .arrows{gap:6px}
+ .full summary{display:grid;grid-template-columns:1fr auto;column-gap:16px;row-gap:2px}
+ .full summary span:not(.pl){grid-column:1;grid-row:2}
+ .full summary .pl{grid-column:2;grid-row:1/3}
+ footer{padding-top:56px;padding-bottom:32px}
+ footer .wrap{gap:36px}
+ .mpage #menu{padding-top:calc(58px + 36px)}
+}
 </style>
 </head>
 <body>
@@ -349,25 +386,19 @@ footer .legal{grid-column:1/-1;border-top:1px solid #3A2C22;padding-top:20px;fon
     <!-- 01 -->
     <div class="beat bl" data-b="p1"><span class="eyebrow">01 · Prologue</span><h2>Every cup begins as two.</h2><p>Strong tea, brewed on its own. Rich milk, simmered on its own. Kept apart until the very last moment.</p></div>
     <!-- 02 -->
-    <div class="beat tl" data-b="r1"><span class="eyebrow">02 · Persian Roots</span><h2>It began in Persia.</h2><p>In the late 1800s, families from Iran began settling in Hyderabad. They brought their cafés, their bakes and their way with tea.</p><div class="lex"><b>Irani</b> from Iran, the land once called Persia</div></div>
-    <div class="beat br" data-b="r2"><h2>The eight-pointed star.</h2><p>A pattern found across Persian tile and plasterwork: two squares, turned to meet each other.</p></div>
-    <div class="beat bl" data-b="r3"><h2>From star to arch.</h2><p>The same geometry, carried from Persia into the doorways of the Deccan.</p></div>
+    <div class="beat tl" data-b="r1"><span class="eyebrow">02 · Persian Roots</span><h2>It began in Persia.</h2><p>In the 1800s, Iranian families brought their cafés, their tea and their eight-pointed star to Hyderabad.</p><div class="lex"><b>Irani</b> from Iran, the land once called Persia</div></div>
     <!-- 03 -->
-    <div class="beat tl" data-b="y1"><span class="eyebrow">03 · Hyderabad</span><h2>A city that made it its own.</h2><p>Under the Nizams, Irani cafés opened on street corners across Hyderabad, and the city fell for their chai.</p></div>
-    <div class="beat br" data-b="y2"><h2>Marble tables. Bentwood chairs.</h2><p>Students, workers, poets and families shared the same tables, from first light until late at night.</p><div class="lex"><b>Irani café</b> the meeting room of old Hyderabad</div></div>
+    <div class="beat tl" data-b="y1"><span class="eyebrow">03 · Hyderabad</span><h2>A city that made it its own.</h2><p>Irani cafés on every corner, and marble tables shared from first light until late at night.</p><div class="lex"><b>Irani café</b> the meeting room of old Hyderabad</div></div>
     <!-- 04 -->
-    <div class="beat tl" data-b="m1"><span class="eyebrow">05 · The Craft</span><h2 class="h1">Slowly heated.</h2><p>The milk goes into its own brass pot, over a low flame. Nothing is rushed.</p></div>
-    <div class="beat br" data-b="m2"><h2>A delicate layer. An unmistakable finish.</h2><p>As the milk simmers, a soft skin of cream forms on top. It's what makes Irani chai so rich.</p><div class="lex"><b>Malai</b> the cream that forms as milk simmers</div></div>
+    <div class="beat tl" data-b="d1"><span class="eyebrow">04 · Dum</span><h2>Slowly brewed. Carefully perfected.</h2><p>Tea leaves go into hot water in a heavy brass pot, and the brew slowly deepens to a dark amber.</p><div class="lex"><b>Dum</b> from the Persian for breath</div></div>
     <!-- 05 -->
-    <div class="beat tl" data-b="d1"><span class="eyebrow">04 · Dum</span><h2>The tea, on its own.</h2><p>Tea leaves go into hot water in a heavy brass pot.</p></div>
-    <div class="beat br" data-b="d3"><h2>Slowly brewed. Carefully perfected.</h2><p>The leaves unfurl and the brew deepens to a dark amber.</p><div class="lex"><b>Dum</b> from the Persian for breath</div></div>
+    <div class="beat tl" data-b="m1"><span class="eyebrow">05 · The Craft</span><h2>Slowly heated.</h2><p>The milk simmers in its own brass pot over a low flame, until a soft skin of cream forms on top. It's what makes Irani chai so rich.</p><div class="lex"><b>Malai</b> the cream that forms as milk simmers</div></div>
     <!-- 06 -->
-    <div class="beat ctr" data-b="two"><span class="eyebrow">06 · The Meeting</span><h2>Two preparations. Kept apart.</h2><p style="margin-top:10px">Until the very last moment.</p></div>
     <div class="call" id="callA" aria-hidden="true"><b>The brew</b><i style="background:#7A3E14"></i>from the <span class="word">dum</span> pot</div>
     <div class="call" id="callB" aria-hidden="true"><b>The milk</b><i style="background:#E4D3B8;border:1px solid #CDB998"></i>with its <span class="word">malai</span></div>
     <div class="beat bl" data-b="pa"><h2>First, the brew.</h2><p>Strong and dark, poured into the cup on its own.</p></div>
     <div class="beat br" data-b="pb"><h2>Then, the milk.</h2><p>Rich and slow-simmered, folded in at the very last moment.</p></div>
-    <div class="beat ctr" data-b="meet"><h2>They meet only in the cup.</h2></div>
+    <div class="beat tl" data-b="meet"><span class="eyebrow">06 · The Meeting</span><h2>They meet only in the cup.</h2><p>Two preparations, kept apart until the very last moment.</p></div>
     <div class="beat b-star" data-b="star"><span>Persian</span> roots. Hyderabadi soul.</div>
     <div class="beat reveal" data-b="rev"><div class="mark">HYDCHAI</div><div class="desc">PERSIAN ROOTS. HYDERABADI SOUL.</div><h2>Two worlds. One cup.</h2></div>
     <ul class="rail" id="rail" aria-label="Story chapters"></ul>
@@ -381,7 +412,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #3A2C22;padding-top:20px;fon
 <section class="blk" id="menu" aria-labelledby="menuH">
   <div class="wrap">
     <div class="head up">
-      <div><span class="eyebrow">08 · Explore the menu</span><h2 id="menuH">The full menu.</h2><p style="margin-top:8px">From Irani chai to Osmania biscuits. Pick anything below and we'll bring it to the table.</p></div>
+      <div><span class="eyebrow">08 · Explore the menu</span><h2 id="menuH">The full menu.</h2><p>From Irani chai to Osmania biscuits. Pick anything below and we'll bring it to the table.</p></div>
       <a class="btn pri" data-swiggy href="#" target="_blank" rel="noopener">Order on Swiggy</a>
     </div>
     <nav class="mnav up" aria-label="Menu categories"><div class="tabs" id="tabs"></div>
@@ -427,9 +458,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid #3A2C22;padding-top:20px;fon
       <div id="storeWrap"></div>
     </div>
     <div class="svc">
-      <article class="up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 10h13v3a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M9 7c-1-1.4 1-2 0-3.6M12.5 7c-1-1.4 1-2 0-3.6"/></svg><h3>Dine in</h3><p>Pull up a chair at any hour. The whole menu, served at the table, with chai poured fresh.</p></article>
-      <article class="up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 3h8v3l1 2v12a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V8l1-2z"/><path d="M7 11h10"/></svg><h3>Takeaway</h3><p>Irani chai to go, from a single cup to a flask for the office.</p><ul><li><span>Single chai</span><b>₹30</b></li><li><span>Irani chai, 250 ml</span><b>₹60</b></li><li><span>Irani chai flask</span><b>₹120</b></li></ul></article>
-      <article class="up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 20h18M5 20v-4a7 7 0 0 1 14 0v4"/><path d="M12 9V6M10 6h4"/></svg><h3>Catering</h3><p>Irani chai, buns and snacks for corporate events, birthday parties, office meetings and wedding functions.</p><a class="lnk" href="tel:+919003175402">Call to book: +91 90031 75402</a></article>
+      <article class="up"><span class="sph"><img src="media/visit/svc-dine.webp" width="900" height="540" alt="A cup of HYDCHAI Irani chai on its saucer" loading="lazy" decoding="async"></span><h3>Dine in</h3><p>Pull up a chair at any hour. The whole menu, served at the table, with chai poured fresh.</p></article>
+      <article class="up"><span class="sph"><img src="media/visit/svc-takeaway.webp" width="900" height="540" alt="A HYDCHAI chai flask and a takeaway cup" loading="lazy" decoding="async"></span><h3>Takeaway</h3><p>Irani chai to go, from a single cup to a flask for the office.</p><ul><li><span>Single chai</span><b>₹30</b></li><li><span>Irani chai, 250 ml</span><b>₹60</b></li><li><span>Irani chai flask</span><b>₹120</b></li></ul></article>
+      <article class="up"><span class="sph"><img src="media/visit/svc-catering.webp" width="900" height="540" alt="Bun maska and a cup of Irani chai" loading="lazy" decoding="async"></span><h3>Catering</h3><p>Irani chai, buns and snacks for corporate events, birthday parties, office meetings and wedding functions.</p><a class="lnk" href="tel:+919003175402">Call to book: +91 90031 75402</a></article>
     </div>
   </div>
 </section>
@@ -473,7 +504,14 @@ if(staticMode)document.documentElement.classList.add("static");
 
 let lenis=null;
 if(window.Lenis&&hasG&&!reduce){lenis=new Lenis({lerp:.1,smoothWheel:true,wheelMultiplier:.9});lenis.on("scroll",ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
-document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{const id=a.getAttribute("href");if(id.length<2)return;const el=document.querySelector(id);if(!el)return;e.preventDefault();if(lenis)lenis.scrollTo(el,{duration:1.6,offset:id==="#top"||id==="#story"?0:-60});else el.scrollIntoView({behavior:reduce?"auto":"smooth"});history.replaceState(null,"",id)}));
+/* Home (and the logo): from far down the page, the page dissolves to cream and comes back at the start, instead of scrolling all the way up */
+const homeFade=()=>{let v=document.getElementById("homeFade");
+  if(!v){v=document.createElement("div");v.id="homeFade";v.setAttribute("aria-hidden","true");v.style.cssText="position:fixed;inset:0;z-index:29;background:var(--bg);opacity:0;pointer-events:none;transition:opacity .38s ease";document.body.appendChild(v)}
+  v.style.pointerEvents="auto";requestAnimationFrame(()=>{v.style.opacity="1"});
+  setTimeout(()=>{if(lenis)lenis.scrollTo(0,{immediate:true,force:true});scrollTo(0,0);
+    setTimeout(()=>{v.style.transition="opacity .7s ease";v.style.opacity="0";setTimeout(()=>{v.style.pointerEvents="none";v.style.transition="opacity .38s ease"},720)},140)},400)};
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{const id=a.getAttribute("href");if(id.length<2)return;const el=document.querySelector(id);if(!el)return;e.preventDefault();
+  if(id==="#top"&&scrollY>innerHeight*1.2&&!reduce){homeFade();history.replaceState(null,"",location.pathname+location.search);return}if(lenis)lenis.scrollTo(el,{duration:1.6,offset:id==="#top"||id==="#story"?0:-60});else el.scrollIntoView({behavior:reduce?"auto":"smooth"});history.replaceState(null,"",id)}));
 
 /* world layout (x): prologue -78 · Persian ceiling -55 · arch -50 · arcade -46…-35.5 · café -26 · counter 0 · ritual table +24 */
 const PAN={x:4.6,z:-.6},POT={x:-4.6,z:-.6};
@@ -991,20 +1029,19 @@ if(!staticMode){
   const join=(at,f)=>tl.set(S,{mixTo:f},at).fromTo(S,{mix:0},{mix:1,duration:.45,ease:"sine.inOut",immediateRender:false},at).set(S,{fr:f,mix:0,mixTo:-1},at+.45);
   /* 01 · PROLOGUE + 02 · PERSIAN ROOTS: two drops, chai and milk, fall onto the Persian star */
   reel(0,71,.3,3.7);
-  show("p1",.6,1.6);show("r1",1.85,2.9);show("r2",3.05,3.9);
+  show("p1",.6,1.6);show("r1",2.35,3.8);
   /* 03 · HYDERABAD: under the arch, into the café, to the cup */
   join(4.0,72);reel(72,143,4.45,3.85);
-  show("r3",4.5,5.3);show("y1",5.5,6.6);show("y2",6.9,8.0);
+  show("y1",4.9,6.35);
   /* 04 · DUM: the flame, the leaves, the brew */
   join(8.3,144);reel(144,215,8.75,3.65);
-  show("d1",8.85,10.2);show("d3",10.6,12.0);
+  show("d1",9.6,11.05);
   /* 05 · THE CRAFT: the flame, the steam, the malai */
   join(12.4,216);reel(216,287,12.85,3.75);
-  show("m1",12.95,14.2);show("m2",14.6,16.2);
+  show("m1",13.8,15.25);
   /* 06 · THE MEETING: brew and milk spiral into the cup, splash, settle */
   join(16.6,288);reel(288,447,17.05,6.15);
-  show("two",17.25,18.45);
-  show("meet",19.4,20.6);
+  show("meet",19.15,20.6);
   show("rev",22.15);
   tl.to({},{duration:.3},END-.3);
 }else{
