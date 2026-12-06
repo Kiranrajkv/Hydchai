@@ -201,6 +201,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .info b{display:block;font-weight:600}
 .info a{text-decoration-color:#CDBFAE;text-underline-offset:3px}
 .info small{color:var(--mut);font-size:13px}
+.info .adr{display:block}
 .brow{display:flex;gap:10px;flex-wrap:wrap}
 .store{width:100%;height:auto;display:block;border-radius:var(--r);background:var(--white);box-shadow:0 30px 60px -36px rgba(60,40,20,.35)}
 .store.photo{aspect-ratio:4/3;object-fit:cover;background:#EFE6DA}
@@ -404,7 +405,7 @@ footer .legal{margin-top:8px}
 </main>
 <footer>
   <div class="wrap">
-    <div><img class="flogo" src="media/brand/logo-light.webp" width="560" height="210" alt="HYDCHAI — Hyderabadi Irani chai" loading="lazy"><p style="margin-top:8px">Hyderabadi Irani chai. Persian roots. Hyderabadi soul.</p><p style="margin-top:4px">Chennai · Open 24/7</p></div>
+    <div><img class="flogo" src="media/brand/logo-light.webp" width="560" height="210" alt="HYDCHAI — Hyderabadi Irani chai" loading="lazy"><p style="margin-top:8px">Hyderabadi Irani chai. Persian roots. Hyderabadi soul.</p><p style="margin-top:4px">Royapettah · Triplicane · Chennai · Open 24/7</p></div>
     <div><h3>Visit</h3><a href="./#story">The story</a><a href="menu.html">Menu</a><a href="./#visit">The café</a><a data-dirs href="#" target="_blank" rel="noopener">Directions</a></div>
     <div><h3>Order and enquiries</h3><a data-swiggy href="#" target="_blank" rel="noopener">Order on Swiggy</a><a href="tel:+919600005804">+91 96000 05804</a></div>
     <div class="legal">© 2026 HYDCHAI. From Hyderabad to Chennai, with love.</div>
@@ -417,7 +418,7 @@ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const hasG=!!(window.gsap&&window.ScrollTrigger);
 if(hasG)gsap.registerPlugin(ScrollTrigger);
 const SWIGGY="https://www.swiggy.com/direct/brand/801758?source=swiggy-direct&subSource=generic";
-const DIRS="https://www.google.com/maps/search/?api=1&query=HYDCHAI+Royapettah+Chennai";
+const DIRS="https://www.google.com/maps/search/?api=1&query=HYDCHAI+Chennai";
 document.querySelectorAll("[data-swiggy]").forEach(a=>a.href=SWIGGY);
 document.querySelectorAll("[data-dirs],#dirs").forEach(a=>a.href=DIRS);
 
