@@ -1030,6 +1030,8 @@ if(!staticMode){
      (the next chapter's first frame fades in over the last frame of the previous one) */
   const reel=(f0,f1,at,dur)=>tl.fromTo(S,{fr:f0},{fr:f1,duration:dur,ease:"none",immediateRender:false},at);
   const join=(at,f)=>tl.set(S,{mixTo:f},at).fromTo(S,{mix:0},{mix:1,duration:.45,ease:"sine.inOut",immediateRender:false},at).set(S,{fr:f,mix:0,mixTo:-1},at+.45);
+  /* a softer join for scenes whose rooms and vessels differ: a warm, steam-like wash of light covers the swap */
+  const wash=(at)=>tl.fromTo(S,{veil:0},{veil:.88,duration:.24,ease:"sine.in",immediateRender:false},at-.02).to(S,{veil:0,duration:.4,ease:"sine.out"},at+.24);
   /* 01 · PROLOGUE + 02 · PERSIAN ROOTS: two drops, chai and milk, fall onto the Persian star */
   reel(0,71,.3,3.7);
   show("p1",.6,1.6);show("r1",2.35,3.8);
@@ -1040,7 +1042,7 @@ if(!staticMode){
   join(8.3,144);reel(144,215,8.75,3.65);
   show("d1",9.6,11.05);
   /* 05 · THE CRAFT: the flame, the steam, the malai */
-  join(12.4,216);reel(216,287,12.85,3.75);
+  join(12.4,216);wash(12.4);reel(216,287,12.85,3.75);
   show("m1",13.8,15.25);
   /* 06 · THE MEETING: brew and milk spiral into the cup, splash, settle */
   join(16.6,288);reel(288,447,17.05,6.15);
